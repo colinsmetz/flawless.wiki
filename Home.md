@@ -10,7 +10,7 @@ A list of features that might be interesting:
 - [ ] Data generation
 - [ ] Data documentation (output the schema in Markdown / HTML for outside documentation)
 - [ ] Add a Livebook tutorial
-- [ ] Helpers to add options to existing schemas (e.g. `original_schema |> with_checks(check1)`)
+- [x] Helpers to add options to existing schemas (e.g. `original_schema |> with_checks(check1)`)
 - [ ] Better integration with Ecto
 - [ ] Error messages translation / override
 - [ ] Customize the default error message on function unions
